@@ -142,7 +142,7 @@ async def process_asking_admin(message: types.Message, state: FSMContext):
         user_username = message.from_user.username
         
         # Определяем администратора (здесь по username)
-        admin_username = "626613743"
+        admin_username = config.admin_userid
         
         if admin_username:            
             # Отправляем вопрос администратору

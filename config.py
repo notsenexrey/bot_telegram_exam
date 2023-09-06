@@ -1,7 +1,10 @@
 import random
 
 # API токен для работы с ботом (надо создать у @BotFather в телеге)
-API_TOKEN = 'your token'
+API_TOKEN = '6598680909:AAFoap6WHNMK_FXKQZuKnPnGZqO3i8Mb3Jo'
+
+# user_id админа чат бота
+admin_userid = '626613743'
 
 # Система выдачи "талонов" на посещение
 visit_starts_at = "15:00" # Когда начинается прием посетителей
